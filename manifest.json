@@ -1,0 +1,125 @@
+{
+  "manifest_version": 2,
+  "version": "1.0.0",
+  "background_color": "#ffffff",
+  "description": "Inserisci i dati e genera il tuo codice fiscale",
+  "dir": "ltr",
+  "lang": "it-IT",
+  "display": "standalone",
+  "name": "codice fiscale",
+  "orientation": "any",
+  "scope": "/cf/",
+  "short_name": "cofi",
+  "start_url": "/cf/",
+  "theme_color": "#ffffff",
+  "iarc_rating_id": "any",
+  "categories": [
+    "government",
+    "lifestyle",
+    "politics",
+    "utilities"
+  ],
+  "screenshots": [
+    {
+      "src": "https://gtesse.altervista.org/cf/screen/SplashScreen.scale-125.png",
+      "sizes": "775x375",
+      "type": "image/png"
+    },
+    {
+      "src": "https://gtesse.altervista.org/cf/screen/SplashScreen.scale-200.png",
+      "sizes": "1240x600",
+      "type": "image/png"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://gtesse.altervista.org/cf/icon/152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://gtesse.altervista.org/cf/icon/144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://gtesse.altervista.org/cf/icon/256.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://gtesse.altervista.org/cf/icon/32.png",
+      "sizes": "32x32",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://gtesse.altervista.org/cf/icon/512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://gtesse.altervista.org/cf/icon/512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "https://gtesse.altervista.org/cf/icon/152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "https://gtesse.altervista.org/cf/icon/144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "https://gtesse.altervista.org/cf/icon/256.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "https://gtesse.altervista.org/cf/icon/32.png",
+      "sizes": "32x32",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "1",
+  "display_override": [
+    "standalone",
+    "browser",
+    "fullscreen",
+    "minimal-ui",
+    "window-controls-overlay"
+  ],
+  "handle_links": "preferred",
+  "share_target": {
+    "method": "GET",
+    "action": "https://gtesse.altervista.org/cf/",
+    "enctype": "application/x-www-form-urlencoded",
+    "params": {
+      "title": "Cf",
+      "text": "Calcolo codice fiscale",
+      "url": "https://gtesse.altervista.org/cf/index.html"
+    }
+  },
+  "edge_side_panel": {
+    "preferred_width": 1
+  },
+  "shortcuts": [
+    {
+      "name": "codice fiscale",
+      "url": "https://gtesse.altervista.org/cf/index.html",
+      "description": "codice fiscale"
+    }
+  ]
+}
